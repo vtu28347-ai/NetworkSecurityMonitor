@@ -1,0 +1,29 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Databases and user data
+*.db
+*.sqlite
+*.sqlite3
+
+# Packet captures and uploaded files
+*.pcap
+*.pcapng
+*.cap
+uploads/*
+!uploads/.gitkeep
+
+# Local configuration
+instance/
+.DS_Store
+Thumbs.db
